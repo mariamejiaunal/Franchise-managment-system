@@ -1,0 +1,6 @@
+@FranchiseManagement.Api_HostAddress = http://localhost:5040
+
+GET {{FranchiseManagement.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
