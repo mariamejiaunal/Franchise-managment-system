@@ -11,6 +11,7 @@ public class AppDbContext : DbContext
     public DbSet<Franchise> Franchises => Set<Franchise>(); // Franchises table set.
     public DbSet<Branch> Branches => Set<Branch>(); // Branches table set.
     public DbSet<Product> Products => Set<Product>(); // Products table set.
+    public DbSet<User> Users => Set<User>(); // Users table set.
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
